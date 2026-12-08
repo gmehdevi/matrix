@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
+<title id="title">Matrices as operations</title><desc id="desc">Illustrative two-dimensional shear: A = [[1,1],[0,1]] maps v = (1,1) to Av = (2,1).</desc>
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#64748b"/></marker>
+  <marker id="arrow-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#0f766e"/></marker>
+  <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563eb"/></marker>
+</defs>
+<rect width="1200" height="560" fill="#f8fafc"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#172033">
+<text x="48" y="47" font-size="28" font-weight="700" text-anchor="start" fill="#172033">Matrices as operations</text>
+<text x="48" y="78" font-size="18" font-weight="400" text-anchor="start" fill="#64748b">Explicit values, readable arithmetic and geometric transformations</text>
+<rect x="48" y="109" width="310" height="377" rx="18" fill="white" stroke="#d8e1eb" stroke-width="1.5"/>
+<text x="74" y="146" font-size="20" font-weight="700" text-anchor="start" fill="#172033">Write the transformation</text>
+<text x="85" y="230" font-size="28" font-weight="400" text-anchor="start" fill="#172033">A =</text>
+<path d="M 169 178 H 157 V 274 H 169" stroke="#172033" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="1"/>
+<path d="M 276 178 H 288 V 274 H 276" stroke="#172033" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="1"/>
+<text x="194" y="213" font-size="28" font-weight="400" text-anchor="middle" fill="#172033">1</text>
+<text x="252" y="213" font-size="28" font-weight="400" text-anchor="middle" fill="#172033">1</text>
+<text x="194" y="258" font-size="28" font-weight="400" text-anchor="middle" fill="#172033">0</text>
+<text x="252" y="258" font-size="28" font-weight="400" text-anchor="middle" fill="#172033">1</text>
+<text x="85" y="329" font-size="26" font-weight="400" text-anchor="start" fill="#0f766e">v = (1, 1)</text>
+<text x="85" y="375" font-size="26" font-weight="400" text-anchor="start" fill="#2563eb">Av = (2, 1)</text>
+<text x="74" y="432" font-size="17" font-weight="400" text-anchor="start" fill="#64748b">One matrix multiplication,</text>
+<text x="74" y="458" font-size="17" font-weight="400" text-anchor="start" fill="#64748b">shown as a 2D shear.</text>
+<rect x="388" y="109" width="764" height="377" rx="18" fill="white" stroke="#d8e1eb" stroke-width="1.5"/>
+<text x="414" y="146" font-size="20" font-weight="700" text-anchor="start" fill="#172033">Inspect the geometric effect</text>
+<line x1="553" y1="186" x2="553" y2="402" stroke="#e8eef5" stroke-width="1" stroke-linecap="round"/>
+<line x1="703" y1="186" x2="703" y2="402" stroke="#e8eef5" stroke-width="1" stroke-linecap="round"/>
+<line x1="853" y1="186" x2="853" y2="402" stroke="#e8eef5" stroke-width="1" stroke-linecap="round"/>
+<line x1="1003" y1="186" x2="1003" y2="402" stroke="#e8eef5" stroke-width="1" stroke-linecap="round"/>
+<line x1="553" y1="402" x2="1072" y2="402" stroke="#e8eef5" stroke-width="1" stroke-linecap="round"/>
+<line x1="553" y1="252" x2="1072" y2="252" stroke="#e8eef5" stroke-width="1" stroke-linecap="round"/>
+<path d="M 553 402 L 703 402 L 703 252 L 553 252 Z" stroke="#0f766e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="#d7efea" opacity="1"/>
+<path d="M 553 402 L 703 402 L 853 252 L 703 252 Z" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="#dbeafe" opacity="0.72"/>
+<line x1="553" y1="402" x2="1094" y2="402" stroke="#64748b" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<line x1="553" y1="402" x2="553" y2="172" stroke="#64748b" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<line x1="553" y1="402" x2="703" y2="252" stroke="#0f766e" stroke-width="3.5" stroke-linecap="round" marker-end="url(#arrow-teal)"/>
+<line x1="553" y1="402" x2="853" y2="252" stroke="#2563eb" stroke-width="3.5" stroke-linecap="round" marker-end="url(#arrow-blue)"/>
+<text x="695" y="234" font-size="24" font-weight="700" text-anchor="end" fill="#0f766e">v</text>
+<text x="868" y="260" font-size="24" font-weight="700" text-anchor="start" fill="#2563eb">Av</text>
+<text x="1110" y="409" font-size="20" font-weight="400" text-anchor="start" fill="#64748b">x</text>
+<text x="548" y="169" font-size="20" font-weight="400" text-anchor="end" fill="#64748b">y</text>
+<text x="703" y="429" font-size="15" font-weight="400" text-anchor="middle" fill="#64748b">1</text>
+<text x="853" y="429" font-size="15" font-weight="400" text-anchor="middle" fill="#64748b">2</text>
+<text x="1003" y="429" font-size="15" font-weight="400" text-anchor="middle" fill="#64748b">3</text>
+<text x="535" y="257" font-size="15" font-weight="400" text-anchor="end" fill="#64748b">1</text>
+<text x="414" y="464" font-size="16" font-weight="400" text-anchor="start" fill="#64748b">Illustrative coordinates; no measured performance data.</text>
+<line x1="48" y1="508" x2="1152" y2="508" stroke="#d8e1eb" stroke-width="1" stroke-linecap="round"/>
+<text x="48" y="537" font-size="13" font-weight="700" text-anchor="start" fill="#64748b">ILLUSTRATIVE PLACEHOLDER</text>
+<text x="1152" y="537" font-size="13" font-weight="400" text-anchor="end" fill="#64748b">Conceptual diagram · not an application screenshot</text>
+</g></svg>
